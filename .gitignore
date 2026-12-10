@@ -1,0 +1,9 @@
+/node_modules
+/dist
+/www
+/.angular
+/out-tsc
+*.log
+/android/.gradle
+/android/local.properties
+/android/app/build
