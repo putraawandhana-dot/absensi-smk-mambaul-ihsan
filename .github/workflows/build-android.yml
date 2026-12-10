@@ -35,7 +35,7 @@ jobs:
         run: sdkmanager "platform-tools" "platforms;android-36" "build-tools;36.0.0"
 
       - name: Install project dependencies
-        run: npm ci
+        run: npm install
 
       - name: Build web assets for Android
         run: npm run build:android
